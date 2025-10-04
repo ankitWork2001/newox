@@ -1,6 +1,5 @@
 // Navbar.jsx
 import { useState } from "react";
-import logo from "../../../public/assets/logo.png"
 import { NavLink } from "react-router-dom";
 
 const  Navbar = ()=>{
@@ -12,7 +11,7 @@ const  Navbar = ()=>{
         <div className="flex justify-between h-16">
           {/* Logo */}
           <div className="flex items-center">
-            <NavLink to="/" className="text-xl font-bold text-blue-600"><img className="w-10" src={logo} alt="logo" /></NavLink>
+            <NavLink to="/" className="text-xl font-bold text-blue-600"><img className="w-10" src="/logo.png" alt="logo" /></NavLink>
           </div>
 
           {/* Desktop Menu */}

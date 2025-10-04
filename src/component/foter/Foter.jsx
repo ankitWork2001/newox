@@ -1,5 +1,4 @@
 import React from 'react'
-import logo  from "../../../public/assets/logo.png"
 
 const Foter = () => {
   return (
@@ -7,7 +6,7 @@ const Foter = () => {
      <div className='grid sm:grid-cols-2 md:grid-cols-3'>
          <div className='p-2 space-y-2 text-center mt-2'>
           <div className='flex justify-center'>
-                        <img className='w-15' src={logo} alt="" />
+                        <img className='w-15' src="/logo.png" alt="" />
 
           </div>
             <p className='mt-3'>Lorem, ipsum dolor.</p>
